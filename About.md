@@ -9,6 +9,6 @@ BlazeandCave's Advancements Pack (1000+ Advancements, Credit to the creator Cavi
 2. No cheats what so ever.
 3. No exploiting. (Tell us so we can fix, u may be rewarded)
 4. Don't destroy other players creations.
-5. No griefing / stealing from other players.
-Breaking of these rules will be punished with Jail-time, chat mute, temp or perm ban, dependable on the case.
+5. No griefing / stealing from other players.  
+Breaking of these rules will be punished with Jail-time, chat mute, temp or perm ban, dependable on the case.  
 Building on top of the [Nether Roof](https://youtu.be/xHj9AcOenGY) is allowed.
