@@ -1,13 +1,13 @@
 ## Info
-Friendly community. Survival. MCMMO. Jobs. Quests. LootChest
+Friendly community. Survival. MCMMO. Jobs. Quests. LootChest. EliteMobs. LevelledMobs and BetterStructures.
 Shop with various items!
-Jobs, earn money while doing your stuff! (Max 3 jobs)
+Jobs, earn money while doing stuff! (Max 3 jobs)
 BlazeandCave's Advancements Pack (1000+ Advancements, Credit to the creator Cavinator1)
 
 ## Rules
 1. Behave.
 2. No cheats what so ever.
-3. No exploiting. &e(Tell us so we can fix, u may be rewarded)
+3. No exploiting. (Tell us so we can fix, u may be rewarded)
 4. Don't destroy other players creations.
 5. No griefing / stealing from other players.
 Breaking of these rules will be punished with Jail-time, chat mute, temp or perm ban, dependable on the case.
