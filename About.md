@@ -4,6 +4,8 @@ Shop with various items!
 Jobs, earn money while doing stuff! (Max 3 jobs)
 BlazeandCave's Advancements Pack (1000+ Advancements, Credit to the creator Cavinator1)
 
+NPC's around spawn are previous or current players that has accumulated upon the years of KKMC's lifespan.
+
 ## Rules
 1. Behave.
 2. No cheats what so ever.
