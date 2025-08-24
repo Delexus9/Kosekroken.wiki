@@ -1,4 +1,4 @@
-To get the list of commands in game type: /c or /c2
+_**To get the list of commands in game type: /c or /c2**_
 
 ### Sethome
 Sethome is a thing where you set your home to a location so you can easily return to it at a later point.  
@@ -13,29 +13,27 @@ Ask a player to teleport to you: **/tpahere playername**
 Extra objectives to complete.
 List of all available quests: **/quest**  
 Add or remove scoreboard for quests: **/quests scoreboard**
-### Imageframe
-Imageframe makes is possible for you to add pictures from the internet to the server! Check out this [video](https://youtu.be/N0PnFbWPD1A) for more info.  
+### [Imageframe](https://youtu.be/N0PnFbWPD1A)
+Imageframe makes is possible for you to add pictures from the internet to the server!  
 ImageFrame: **/if (create, get)**  
 ### Jobs
 You get payed for doing tasks related to the job you pick, basically "passive" income.   
 If you pick Miner, you get payed to mine.  
 For more info, check out spawn and click the info signs above the jobs to see more detailed what you get payed for doing what.  
 Jobs for a specific player: **/jobs stats playername**  
-### MCMMO
+### [MCMMO](https://mcmmo.fandom.com/wiki/McMMO_Wiki)
 MCMMO is a plugin where you progress through doing the different activities. Higher level = more gain.  
 MCMMO: **/mctop /mctop** *space - tab to insert field*  
 ### Interactivechat
-Show of your stuff in chat.
-Item in hand: [hand]
-Inventory: [inv]
-Enderchest: [ender]
-Money: [money]
+Show of your stuff in chat.  
+Item in hand: [hand]  
+Inventory: [inv]  
+Enderchest: [ender]  
+Money: [money]  
 More info: **/interactivechat list**  
 ### Misc
-Rank info: **/ranks**  
+[Rank](https://github.com/Delexus9/Kosekroken/wiki/Ranks) info: **/ranks**  
 Rules of the server: **/rules**  
 About the server: **/info**    
-
-  
 Cosmetics: **/uc menu**  
 Elitemobs: **/em (money, rank, stats)**  
