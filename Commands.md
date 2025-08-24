@@ -5,10 +5,10 @@ Sethome is a thing where you set your home to a location so you can easily retur
 Best used at your base.  
 To set, delete, TP home: **/sethome /delhome /home** 
 ### Warp 
-Warp / teleport to someone or get someone to teleport to you.
-Warp to spawn, shop! **/spawn /shop**  
+Warp / teleport to someone or get someone to teleport to you.  
 Teleport to player: **/tpa playername**
-Ask a player to teleport to you: **/tpahere playername**
+Ask a player to teleport to you: **/tpahere playername**  
+Warp to spawn, shop! **/spawn /shop**  
 ### Quests  
 Extra objectives to complete.
 List of all available quests: **/quest**  
