@@ -9,12 +9,12 @@ Warp / teleport to someone or get someone to teleport to you.
 Teleport to player: **/tpa playername**
 Ask a player to teleport to you: **/tpahere playername**  
 Warp to spawn, shop **/spawn /shop**  
-### Quests  
+### [Quests](https://github.com/Delexus9/Kosekroken/wiki/Quests)  
 Extra objectives to complete.
 List of all available quests: **/quest**  
 Add or remove scoreboard for quests: **/quests scoreboard**
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
-Imageframe makes is possible for you to add pictures from the internet to the server!  
+Imageframe makes is possible for you to add pictures from the internet to your base!  
 ImageFrame: **/if (create, get)**  
 ### Jobs
 You get payed for doing tasks related to the job you pick, basically "passive" income.   
@@ -30,10 +30,10 @@ Item in hand: [hand]
 Inventory: [inv]  
 Enderchest: [ender]  
 Money: [money]  
-More info: **/interactivechat list**  
+More commands: **/interactivechat list**  
 ### Misc
 [Rank](https://github.com/Delexus9/Kosekroken/wiki/Ranks) info: **/ranks**  
-Rules of the server: **/rules**  
-About the server: **/info**    
+[Rules](https://github.com/Delexus9/Kosekroken/wiki/About#rules) of the server: **/rules**  
+[About](https://github.com/Delexus9/Kosekroken/wiki/About) the server: **/info**    
 Cosmetics: **/uc menu**  
 Elitemobs: **/em (money, rank, stats)**  
