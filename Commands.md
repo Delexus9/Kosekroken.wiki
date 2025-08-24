@@ -1,16 +1,41 @@
 To get the list of commands in game type: /c or /c2
 
-To set, delete, TP home: **/sethome /delhome /home**  
+### Sethome
+Sethome is a thing where you set your home to a location so you can easily return to it at a later point.  
+Best used at your base.  
+To set, delete, TP home: **/sethome /delhome /home** 
+### Warp 
+Warp / teleport to someone or get someone to teleport to you.
 Warp to spawn, shop! **/spawn /shop**  
-Teleport to player: **/tpa playername**  
+Teleport to player: **/tpa playername**
+Ask a player to teleport to you: **/tpahere playername**
+### Quests  
+Extra objectives to complete.
 List of all available quests: **/quest**  
-Add or remove scoreboard for quests: **/quests scoreboard**  
+Add or remove scoreboard for quests: **/quests scoreboard**
+### Imageframe
+Imageframe makes is possible for you to add pictures from the internet to the server! Check out this [video](https://youtu.be/N0PnFbWPD1A) for more info.  
+ImageFrame: **/if (create, get)**  
+### Jobs
+You get payed for doing tasks related to the job you pick, basically "passive" income.   
+If you pick Miner, you get payed to mine.  
+For more info, check out spawn and click the info signs above the jobs to see more detailed what you get payed for doing what.  
+Jobs for a specific player: **/jobs stats playername**  
+### MCMMO
+MCMMO is a plugin where you progress through doing the different activities. Higher level = more gain.  
+MCMMO: **/mctop /mctop** *space - tab to insert field*  
+### Interactivechat
+Show of your stuff in chat.
+Item in hand: [hand]
+Inventory: [inv]
+Enderchest: [ender]
+Money: [money]
+More info: **/interactivechat list**  
+### Misc
 Rank info: **/ranks**  
 Rules of the server: **/rules**  
-About the server: **/info**   
-MCMMO: **/mctop /mctop** *space - tab to insert field*  
-Interactivechat: **/interactivechat list**  
-ImageFrame: **/if (create, get)**  
-Jobs for a specific player: **/jobs stats playername**  
+About the server: **/info**    
+
+  
 Cosmetics: **/uc menu**  
 Elitemobs: **/em (money, rank, stats)**  
