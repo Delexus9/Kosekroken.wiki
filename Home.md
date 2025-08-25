@@ -1,7 +1,7 @@
 Welcome to the KosekrokenMC wiki!
 Easy to use & navigate through the different kind of aspect of Kosekroken Minecraft. 
 Added bonus it's also easier to read and shuffle through things here than on info signs in-game.
-
+<img width="1920" height="1080" alt="2025-08-25_19 52 32" src="https://github.com/user-attachments/assets/c5c7b7a4-5616-44d6-b4e5-20d31d1e6ec9" />
 ***
 
 ## Kosekroken
@@ -10,4 +10,5 @@ Be nice to others and others will be nice to you mentality goes a long way.
 Fun fact: Kosekroken name was just some silly placeholder since it was the first thing that popped into my mind when making a Discord server for a few friends. Now it has become a good solid community of nice people♥ Kosekroken means snuggle(kose)corner(kroken). 
 
 ***
+
 
