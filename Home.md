@@ -1,7 +1,7 @@
 Welcome to the KosekrokenMC wiki!
 Easy to use & navigate through the different kind of aspect of Kosekroken Minecraft. 
 Added bonus it's also easier to read and shuffle through things here than on info signs in-game.
-<img width="1920" height="1080" alt="2025-08-25_19 52 32" src="https://github.com/user-attachments/assets/c5c7b7a4-5616-44d6-b4e5-20d31d1e6ec9" />
+<img width="1080" height="720" alt="2025-08-25_19 52 32" src="https://github.com/user-attachments/assets/c5c7b7a4-5616-44d6-b4e5-20d31d1e6ec9" />
 ***
 
 ## Kosekroken
