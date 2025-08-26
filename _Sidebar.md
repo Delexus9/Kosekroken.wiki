@@ -8,3 +8,5 @@
 [Quests](https://github.com/Delexus9/Kosekroken/wiki/Quests)  
 
 [Ranks](https://github.com/Delexus9/Kosekroken/wiki/Ranks)
+
+[Tools](https://github.com/Delexus9/Kosekroken/wiki/Tools)
