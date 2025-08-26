@@ -5,7 +5,7 @@ Anything missing? Let me know.
 Info about flowers and where to find them. Specially helpful for the first Tales quest.
 
 ### [Brewing chart](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7b/Minecraft_brewing_en.png/revision/latest?cb=20221014112452)
-A easy overlook of what potions to brew.
+An overview of what potions to brew.
 
 ### [Villager trades](https://beebom.com/wp-content/uploads/2022/01/Villager-Trades-in-Minecraft-Chart-HD.jpg)
 What block to which villager to get what trades.
@@ -27,7 +27,7 @@ Browse this section for some QoL changes for your Minecraft experience.
 Mix to get your perfect armor trim.
 
 ### [Dye Chart](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/78/Dye_Recipes.png/revision/latest?cb=20231102220721)
-Like colors?
+You like colors?
 
 ### [Design Tool](https://mcdesign.michd.me)
 Draw your builds in a browser.
