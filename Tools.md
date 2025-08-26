@@ -31,3 +31,6 @@ You like colors?
 
 ### [Design Tool](https://mcdesign.michd.me)
 Draw your builds in a browser.
+
+### [Minecraft Wiki](https://minecraft.fandom.com)
+Fandom version of the Minecraft Wiki.
