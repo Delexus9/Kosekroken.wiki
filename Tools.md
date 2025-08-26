@@ -2,7 +2,7 @@ A list of helpful tools.
 Anything missing? Let me know.
 
 ### [Flowers](https://minecraft.fandom.com/wiki/Flower)
-Info about flowers and where to find them. Specially helpful for the first quest.
+Info about flowers and where to find them. Specially helpful for the first Tales quest.
 
 ### [Brewing chart](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7b/Minecraft_brewing_en.png/revision/latest?cb=20221014112452)
 A easy overlook of what potions to brew.
