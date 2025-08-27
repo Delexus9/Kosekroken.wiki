@@ -5,7 +5,7 @@ Anything missing? Let me know.
 Info about flowers and where to find them. Specially helpful for the first Tales quest.
 
 ### [Brewing chart](https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/7b/Minecraft_brewing_en.png/revision/latest?cb=20221014112452)
-An overview of what potions to brew.
+An overview of how to brew what potions.
 
 ### [Villager trades](https://beebom.com/wp-content/uploads/2022/01/Villager-Trades-in-Minecraft-Chart-HD.jpg)
 What block to which villager to get what trades.
@@ -18,7 +18,7 @@ This calculator can help you hit the spot if you are making a portal system in t
 1 block in the nether is 8 blocks in the overworld. 
 
 ### [Hopper Calculator](https://ravinmaddhatter.com/2023/08/14/hopper-clock-calculator)
-When timing is important for your builds.
+When timing is important for your redstone builds.
 
 ### [Resource Packs](https://vanillatweaks.net/picker/resource-packs)
 Browse this section for some QoL changes for your Minecraft experience.
