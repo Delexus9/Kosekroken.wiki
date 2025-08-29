@@ -15,6 +15,7 @@ To get a list of the quests you're currently on, toggle a quest to scoreboard (S
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some quests in groups where it is enabled. Currently no quests support this and I will update this list further as some quests have this added.
+/party info
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
 ImageFrame: **/if (create, get)**  
