@@ -17,7 +17,8 @@ Toggle scoreboard for quests: **/quests scoreboard**
 This makes it possible to do some part of quests in groups where it is enabled.
 Currently these quests parts supports being done as a group: 
 - First part of RateMyDab's Tale. 
-- Second part of Delexus's Tale.
+- Second part of Delexus's Tale.  
+
 Command for more info: /party ?
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
