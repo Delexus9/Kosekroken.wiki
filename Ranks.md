@@ -29,7 +29,7 @@ This is the donator rank.
 Cosmetic access to buy Particle effects, Gadgets, Hats, Death Effects, Emotes and Mini-pets with in game money.  
 Limit of 20 ImageFrames + You can add animated Imageframes.  
 
-### Prince / Princess 
+### Jarl
 Moderators  
 ### King 
 Owner  
