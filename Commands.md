@@ -15,6 +15,9 @@ To get a list of the quests you're currently on, toggle a quest to scoreboard (S
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled.
+  
+**This is currently not working as intended. Dev is contacted and informed about the issue.**
+
 Currently these quests parts supports being done as a group: 
 - First part of RateMyDab's Tale. 
 - Second part of Delexus's Tale.  
