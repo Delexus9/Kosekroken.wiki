@@ -13,7 +13,8 @@ Warp to spawn, shop **/spawn /shop**
 Extra objectives to complete.  
 To get a list of the quests you're currently on, toggle a quest to scoreboard (Shift-left click quest in menu) or cancel a quest (left click quest in menu): **/quests**  
 Toggle scoreboard for quests: **/quests scoreboard**  
-
+### [Parties](https://mcmmo.fandom.com/wiki/Parties)
+This makes it possible to do some quests in groups where it is enabled. Currently no quests support this and I will update this list further as some quests have this added.
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
 ImageFrame: **/if (create, get)**  
