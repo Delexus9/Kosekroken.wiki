@@ -15,14 +15,11 @@ To get a list of the quests you're currently on, toggle a quest to scoreboard (S
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled.
-  
-**This is currently not working as intended. Dev is contacted and informed about the issue.**
-
-Currently these quests parts supports being done as a group: 
-- First part of RateMyDab's Tale. 
-- Second part of Delexus's Tale.  
-
-Command for more info: /party ?
+You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)
+Creates a new party: /party create partyname  
+Invite players to your party: /party invite  
+Leave a party: /party quit   
+More info: /party ?    
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
 Command for creating or getting your image: **/if (create, get)**  
