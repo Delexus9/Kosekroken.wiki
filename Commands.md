@@ -15,7 +15,7 @@ To get a list of the quests you're currently on, toggle a quest to scoreboard (S
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled.  
-You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)
+You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)  
 Creates a new party: /party create partyname  
 Invite players to your party: /party invite  
 Leave a party: /party quit   
