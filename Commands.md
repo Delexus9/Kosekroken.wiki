@@ -15,7 +15,7 @@ To get a list of the quests you're currently on, toggle a quest to scoreboard (S
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled within the quest.  
-You must be on the same quest + same stage within that quest for this to work.
+You must be on the same quest + same stage within that quest for this to work.  
 Creates a new party: /party create partyname  
 Invite players to your party: /party invite  
 Leave a party: /party quit   
