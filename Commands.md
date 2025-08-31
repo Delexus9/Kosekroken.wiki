@@ -14,12 +14,13 @@ Extra objectives to complete.
 To get a list of the quests you're currently on, toggle a quest to scoreboard (Shift-left click quest in menu) or cancel a quest (left click quest in menu): **/quests**  
 Toggle scoreboard for quests: **/quests scoreboard**  
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
-This makes it possible to do some part of quests in groups where it is enabled.  
-You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)  
+This makes it possible to do some part of quests in groups where it is enabled within the quest.  
+You must be on the same quest + same stage within that quest for this to work.
 Creates a new party: /party create partyname  
 Invite players to your party: /party invite  
 Leave a party: /party quit   
-More info: /party ?    
+More info: /party ?  
+You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)     
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
 Command for creating or getting your image: **/if (create, get)**  
