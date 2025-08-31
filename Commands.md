@@ -16,11 +16,12 @@ Toggle scoreboard for quests: **/quests scoreboard**
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled within the quest.  
 You must be on the same quest + same stage within that quest for this to work.  
+You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)
+Parties also makes it possible to enable shared experience and items within the group.   
 Creates a new party: /party create partyname  
 Invite players to your party: /party invite  
 Leave a party: /party quit   
-More info: /party ?  
-You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)     
+More info: /party ?   
 ### [Imageframe](https://youtu.be/N0PnFbWPD1A)
 Imageframe makes is possible for you to add pictures from the internet to your base!  
 Command for creating or getting your image: **/if (create, get)**  
