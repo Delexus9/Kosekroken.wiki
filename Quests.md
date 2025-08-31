@@ -17,3 +17,10 @@ Daily quests grants a quest point per daily completed.
 ## Dungeon
 There is one dungeon quest that resets every 2 days.
 Here you have to enter Fidelis Braccas. A little dungeon challenge where you can go alone or with a group. Made by Delexus.
+## Parties
+Some quests can be done while in a party.
+Currently these quests parts supports being done as a group: 
+- First part of RateMyDab's Tale. 
+- Second part of Delexus's Tale.  
+
+More info about parties [here](https://github.com/Delexus9/Kosekroken/wiki/Commands#parties).  
