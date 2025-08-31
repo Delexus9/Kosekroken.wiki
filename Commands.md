@@ -16,7 +16,7 @@ Toggle scoreboard for quests: **/quests scoreboard**
 ### [Parties](https://mcmmo.fandom.com/wiki/Parties)
 This makes it possible to do some part of quests in groups where it is enabled within the quest.  
 You must be on the same quest + same stage within that quest for this to work.  
-You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties)
+You can find a list of all quests that support party [here](https://github.com/Delexus9/Kosekroken/wiki/Quests#parties).  
 Parties also makes it possible to enable shared experience and items within the group.   
 Creates a new party: /party create partyname  
 Invite players to your party: /party invite  
