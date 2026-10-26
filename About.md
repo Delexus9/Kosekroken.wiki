@@ -1,5 +1,6 @@
 ## Info
 Friendly community. Survival. MCMMO. Jobs. Quests.
+
 Shop with various items!
 Jobs, earn money while doing stuff! (Max 3 jobs)
 BlazeandCave's Advancements Pack (1000+ Advancements, Credit to the creator Cavinator1)
