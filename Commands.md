@@ -45,4 +45,3 @@ More commands: **/interactivechat list**
 [Rules](https://github.com/Delexus9/Kosekroken/wiki/About#rules) of the server: **/rules**  
 [About](https://github.com/Delexus9/Kosekroken/wiki/About) the server: **/info**    
 Cosmetics: **/uc menu**  
-Elitemobs: **/em (money, rank, stats)**  
