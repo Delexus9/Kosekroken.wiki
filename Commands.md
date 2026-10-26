@@ -8,7 +8,7 @@ To set, delete, TP home: **/sethome /delhome /home**
 Warp / teleport to someone or get someone to teleport to you.  
 Teleport to player: **/tpa playername**
 Ask a player to teleport to you: **/tpahere playername**  
-Warp to spawn, shop **/spawn /shop**  
+Warp to spawn, shop **/spawn**  
 ### [Quests](https://github.com/Delexus9/Kosekroken/wiki/Quests)  
 Extra objectives to complete.  
 To get a list of the quests you're currently on, toggle a quest to scoreboard (Shift-left click quest in menu) or cancel a quest (left click quest in menu): **/quests**  
