@@ -48,3 +48,4 @@ You can press tab after typing in bac_team_ to see the list of teams.
 [Rules](https://github.com/Delexus9/Kosekroken/wiki/About#rules) of the server: **/rules**  
 [About](https://github.com/Delexus9/Kosekroken/wiki/About) the server: **/info**    
 Cosmetics: **/uc menu**  
+[Donator/Noble](https://github.com/Delexus9/Kosekroken/wiki/Ranks#noble) info: **/donate**
