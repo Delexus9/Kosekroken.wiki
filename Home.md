@@ -3,7 +3,8 @@ Easy to use & navigate through the different kind of aspect of Kosekroken Minecr
 Added bonus it's also easier to read and shuffle through things here than on info signs in-game.
 ## Map of the spawn area  
 This map can be found by the main entrance to the castle and is updated when something new is added.
-<img width="1080" height="720" alt="2025-08-25_19 52 32" src="https://github.com/user-attachments/assets/c5c7b7a4-5616-44d6-b4e5-20d31d1e6ec9" />
+<img width="1005" height="950" alt="image" src="https://github.com/user-attachments/assets/526c986d-1135-4394-898b-dbce9b4f580d" />
+
 ***
 
 ## Kosekroken
