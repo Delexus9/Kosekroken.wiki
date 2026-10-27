@@ -40,6 +40,9 @@ Inventory: [inv]
 Enderchest: [ender]  
 Money: [money]  
 More commands: **/interactivechat list**  
+### [BlazesandCave's Advancement Pack](https://modrinth.com/datapack/blazeandcaves-advancements-pack)
+To join a team, use the following command: /team join bac_team_<colour> <player's name>
+You can press tab after typing in bac_team_ to see the list of teams.
 ### Misc
 [Rank](https://github.com/Delexus9/Kosekroken/wiki/Ranks) info: **/ranks**  
 [Rules](https://github.com/Delexus9/Kosekroken/wiki/About#rules) of the server: **/rules**  
